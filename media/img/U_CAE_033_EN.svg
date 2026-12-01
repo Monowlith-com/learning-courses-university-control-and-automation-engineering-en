@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="432pt" viewBox="0 0 720 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original U_CAE teaching graphic</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 720 432 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 74.5632 245.097 
+L 204.3072 245.097 
+L 204.3072 187.083 
+L 74.5632 187.083 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #ffffff; stroke: #175c91; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 295.128 245.097 
+L 424.872 245.097 
+L 424.872 187.083 
+L 295.128 187.083 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #ffffff; stroke: #175c91; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 515.6928 245.097 
+L 645.4368 245.097 
+L 645.4368 187.083 
+L 515.6928 187.083 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #ffffff; stroke: #175c91; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 206.305546 216.09 
+Q 249.7179 216.09 291.341399 216.09 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 284.941399 212.89 
+L 291.341399 216.09 
+L 284.941399 219.29 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 426.870346 216.09 
+Q 470.2827 216.09 511.906199 216.09 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 505.506199 212.89 
+L 511.906199 216.09 
+L 505.506199 219.29 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 139.4352 314.292659 
+Q 139.4352 280.693656 139.4352 248.883507 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 136.2352 255.283507 
+L 139.4352 248.883507 
+L 142.6352 255.283507 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 580.5648 245.097 
+L 580.5648 316.296 
+L 139.4352 316.296 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="139.4352" y="219.40125" transform="rotate(-0 139.4352 219.40125)">Idle</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="360" y="219.40125" transform="rotate(-0 360 219.40125)">Inspect</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="580.5648" y="219.40125" transform="rotate(-0 580.5648 219.40125)">Done</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="249.7176" y="193.03125" transform="rotate(-0 249.7176 193.03125)">Job</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="470.2824" y="193.03125" transform="rotate(-0 470.2824 193.03125)">Result</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="360" y="343.34025" transform="rotate(-0 360 343.34025)">Reset</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 500; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="360" y="21.557344" transform="rotate(-0 360 21.557344)">Finite-state machines and events</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p05b21593c9">
+   <rect x="35.64" y="84.24" width="648.72" height="316.44"/>
+  </clipPath>
+ </defs>
+</svg>

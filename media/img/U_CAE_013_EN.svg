@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="432pt" viewBox="0 0 720 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Original U_CAE teaching graphic</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 720 432 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 142.6788 225.5832 
+C 147.495992 225.5832 152.116532 224.027235 155.522801 221.257987 
+C 158.92907 218.48874 160.84296 214.732307 160.84296 210.816 
+C 160.84296 206.899693 158.92907 203.14326 155.522801 200.374013 
+C 152.116532 197.604765 147.495992 196.0488 142.6788 196.0488 
+C 137.861608 196.0488 133.241068 197.604765 129.834799 200.374013 
+C 126.42853 203.14326 124.51464 206.899693 124.51464 210.816 
+C 124.51464 214.732307 126.42853 218.48874 129.834799 221.257987 
+C 133.241068 224.027235 137.861608 225.5832 142.6788 225.5832 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #ffffff; stroke: #175c91; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 102.510346 210.816 
+Q 111.864071 210.816 119.428941 210.816 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 113.028941 207.616 
+L 119.428941 210.816 
+L 113.028941 214.016 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 178.3584 239.823 
+L 314.5896 239.823 
+L 314.5896 181.809 
+L 178.3584 181.809 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #ffffff; stroke: #175c91; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 366.4872 239.823 
+L 509.2056 239.823 
+L 509.2056 181.809 
+L 366.4872 181.809 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #ffffff; stroke: #175c91; stroke-width: 1.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 164.139934 210.816 
+Q 170.247695 210.816 174.566602 210.816 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 168.166602 207.616 
+L 174.566602 210.816 
+L 168.166602 214.016 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 316.588342 210.816 
+Q 340.537296 210.816 362.697397 210.816 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 356.297397 207.616 
+L 362.697397 210.816 
+L 356.297397 214.016 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 511.20454 210.816 
+Q 546.507192 210.816 580.02099 210.816 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 573.62099 207.616 
+L 580.02099 210.816 
+L 573.62099 214.016 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 142.6788 314.295878 
+Q 142.6788 271.466091 142.6788 230.425159 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 139.4788 236.825159 
+L 142.6788 230.425159 
+L 145.8788 236.825159 
+z
+" clip-path="url(#p05b21593c9)" style="fill: #263646; stroke: #263646; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 561.1032 210.816 
+L 561.1032 316.296 
+L 142.6788 316.296 
+" clip-path="url(#p05b21593c9)" style="fill: none; stroke: #263646; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="77.8068" y="214.12725" transform="rotate(-0 77.8068 214.12725)">Reference R</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="142.6788" y="214.12725" transform="rotate(-0 142.6788 214.12725)">Σ</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="246.474" y="214.12725" transform="rotate(-0 246.474 214.12725)">C = 2</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="437.8464" y="214.12725" transform="rotate(-0 437.8464 214.12725)">G = 1/(s+1)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="622.7316" y="187.75725" transform="rotate(-0 622.7316 187.75725)">Output Y</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="162.1404" y="244.71645" transform="rotate(-0 162.1404 244.71645)">−</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="360" y="338.06625" transform="rotate(-0 360 338.06625)">Feedback</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="171.8712" y="187.75725" transform="rotate(-0 171.8712 187.75725)">e</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="340.5384" y="187.75725" transform="rotate(-0 340.5384 187.75725)">u</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 500; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263646" x="360" y="21.557344" transform="rotate(-0 360 21.557344)">Block diagram algebra</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p05b21593c9">
+   <rect x="35.64" y="84.24" width="648.72" height="316.44"/>
+  </clipPath>
+ </defs>
+</svg>
