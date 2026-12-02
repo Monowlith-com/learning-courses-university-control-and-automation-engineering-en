@@ -2,9 +2,9 @@
 document_id: university_control_and_automation_engineering_en:introduction
 series_id: university_control_and_automation_engineering_en:_index
 series_part: 1
-document_version: 1.0.4
+document_version: 1.0.5
 created: '2026-11-29'
-updated: '2026-11-29'
+updated: "2026-12-02"
 title: Introduction – Control and Automation Engineering
 author: Stephan Kühn
 document_type: Introduction
@@ -70,5 +70,5 @@ Control and automation engineering therefore connects process description, decis
 - [TH Bingen – Automation and Control Engineering](https://www.th-bingen.de/studium/bachelor/automation-and-control-engineering) · Programme details; curricular context · Last accessed: 2026-11-29
 - [TU Dresden – Mechatronics](https://tu-dresden.de/ing/elektrotechnik/rst/studium/studiengaenge-neu/mechatronik) · MT-12 13 01, MT-M04-G; curricular context · Last accessed: 2026-11-29
 - [KIT – DPE Lehrangebote](https://www.mvm.kit.edu/7130.php) · Bachelor and master studies; curricular context · Last accessed: 2026-11-29
-- [Lucia / Fiedler – Basics of model predictive control](https://www.do-mpc.com/en/latest/theory_mpc.html) · Basics of model predictive control; horizon, constraints and repeated optimization · Last accessed: 2026-11-29
+- [Lucia / Fiedler – Basics of model predictive control](https://www.do-mpc.com/en/latest/theory_mpc.html) · Basics of model predictive control; horizon, constraints and repeated optimization · Last accessed: 2026-12-02
 - [NIST SP 800-82 Rev. 3 – Guide to Operational Technology Security](https://csrc.nist.gov/pubs/sp/800/82/r3/final) · Final, 2023-09-28; revision 4 only draft as of access date; overview, no compliance approval · Last accessed: 2026-11-29
